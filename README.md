@@ -2,6 +2,8 @@
 
 This repository reproduces the full U.S. Treasury yield curve from the observable 3‑month rate using Cox–Ingersoll–Ross (CIR) models and several deterministic extensions. The end-to-end workflow lives in the Colab-ready notebook `Yield_Curve_CIR_Extensions.ipynb`, which loads the data, calibrates the base model, layers on extensions, and reports diagnostics and performance metrics.
 
+Google Colab Notebook: [Yield-Cruve](https://colab.research.google.com/drive/1XgJhM5-6L9wG-Njtx8W0ALC35AVyXhef?usp=sharing)
+
 ## Project Objectives
 
 - Calibrate the single-factor CIR short-rate model to 3M yields.
@@ -83,13 +85,3 @@ When running on Google Colab:
 2. (Optional) Upload supporting plots folder; the notebook recreates it automatically if absent.
 3. Execute the workflow cells sequentially; interactive widgets are not required.
 4. Download or take note of the reported R² metrics for reporting.
-
-## Future Work
-
-Potential enhancements noted in the notebook:
-
-- Introduce true jump-diffusion dynamics with Poisson jump components.
-- Explore time-varying parameters κ(t), θ(t) with smoothing penalties.
-- Incorporate Kalman filtering more robustly by tuning state-space hyperparameters.
-
-Feel free to open an issue or start a new branch if you extend the pipeline. Contributions should maintain the single-notebook deliverable requirement and preserve the ≥ 0.85 out-of-sample R² target.
